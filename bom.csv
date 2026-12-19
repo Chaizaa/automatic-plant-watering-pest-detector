@@ -1,0 +1,9 @@
+﻿Name,Quantity,Component
+"1","1"," Breadboard Small"
+"R3","1","220 Ω Resistor"
+"U2","1"," Arduino Uno R3"
+"U3","1"," LCD 16 x 2"
+"SEN1","1"," Soil Moisture Sensor"
+"M1, M2","2"," DC Motor"
+"Rpot1","1","250 kΩ Potentiometer"
+"PIR1","1","'-12.5 , -121.4931037092357 , -61.24834305392932 , -97.99287388769488  PIR Sensor"
